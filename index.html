@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You're In! — An American Tail: A Night of Stars and Song</title>
+
+<!-- ========== OG / SOCIAL — ticket-holder framing; shares self-route to the public page ========== -->
+<meta property="og:title" content="Ticket Holder Access — An American Tail, Live">
+<meta property="og:description" content="This is the access page for ticket holders. Want to join us September 10? Get tickets at circle.org/benefit2026">
+<meta property="og:image" content="https://static1.squarespace.com/static/5f80b70aa6b3aa7e724c3426/t/6a627790e5b232381a79d45c/1784838032454/AAT+Website+Banner.png?format=1500w">
+<meta property="og:url" content="https://watch.circle.org/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Caveat:wght@600&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --gold:#FDBF4C; --red:#EA282C; --deep:#256583; --sky:#03BDE8;
+    --ink:#1d2b36; --paper:#fffdf6;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{
+    font-family:'Rubik',sans-serif;
+    background:var(--gold);
+    background-image:radial-gradient(circle at 20% 10%, #ffd980 0%, transparent 45%),
+                     radial-gradient(circle at 85% 90%, #f5a92e 0%, transparent 40%);
+    color:var(--ink);
+    min-height:100vh;
+    display:flex;align-items:flex-start;justify-content:center;
+    padding:24px 16px 48px;
+    line-height:1.5;
+  }
+  .card{
+    background:var(--paper);
+    max-width:560px;width:100%;
+    border-radius:18px;
+    box-shadow:0 24px 60px rgba(37,101,131,.35);
+    padding:36px 28px 28px;
+    text-align:center;
+    border-top:8px solid var(--red);
+  }
+  .eyebrow{font-family:'Caveat',cursive;font-size:26px;color:var(--deep);margin-bottom:4px;}
+  h1{font-family:'Young Serif',serif;font-size:clamp(28px,6vw,40px);line-height:1.08;margin-bottom:6px;}
+  h1 .live{color:var(--red);}
+  .sub{font-size:15px;color:#4a5a66;margin-bottom:20px;}
+  .count{display:flex;gap:10px;justify-content:center;margin:0 0 22px;}
+  .unit{background:var(--deep);color:#fff;border-radius:10px;padding:10px 0;width:76px;}
+  .unit b{font-family:'Young Serif',serif;font-size:26px;display:block;line-height:1;}
+  .unit span{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.85;}
+  .state{display:none;}
+  .state.active{display:block;}
+  .pill{display:inline-block;background:#e8f6ec;color:#256b3f;font-weight:700;font-size:13px;letter-spacing:.06em;padding:7px 16px;border-radius:999px;margin-bottom:14px;}
+  .steps{text-align:left;background:#fff8e8;border:1px solid #f0d9a0;border-radius:12px;padding:16px 18px;margin:0 auto 20px;max-width:440px;font-size:14px;color:#4a5a66;}
+  .steps b{color:var(--ink);}
+  .steps p{margin-bottom:8px;}
+  .steps p:last-child{margin-bottom:0;}
+  .watch{display:inline-block;background:var(--red);color:#fff;font-weight:700;font-size:19px;text-decoration:none;padding:16px 42px;border-radius:12px;box-shadow:0 8px 22px rgba(234,40,44,.4);transition:transform .12s ease;}
+  .watch:hover{transform:translateY(-2px);}
+  .live-note{font-size:13px;color:#4a5a66;margin-top:12px;}
+
+  /* ===== share block ===== */
+  .share{background:#eef7fb;border:1px solid #bfe3f2;border-radius:12px;padding:18px 16px;margin:6px 0 24px;}
+  .share h2{font-family:'Young Serif',serif;font-size:19px;margin-bottom:4px;}
+  .share p{font-size:13.5px;color:#4a5a66;margin-bottom:12px;}
+  .share-btn{display:inline-block;background:var(--deep);color:#fff;font-weight:700;font-size:16px;border:none;cursor:pointer;text-decoration:none;padding:13px 30px;border-radius:10px;font-family:'Rubik',sans-serif;}
+  .share-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:10px;}
+  .share-row a{font-size:13.5px;font-weight:600;color:var(--deep);text-decoration:none;background:#fff;border:1px solid #cfe6f1;border-radius:8px;padding:8px 14px;}
+
+  /* ===== event info ===== */
+  .info{text-align:left;border-top:1px solid #eadfc4;padding-top:22px;margin-top:4px;}
+  .info h2{font-family:'Young Serif',serif;font-size:21px;text-align:center;margin-bottom:14px;}
+  .cast{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:20px;}
+  .castcard{background:#fff8e8;border:1px solid #f0d9a0;border-radius:12px;padding:12px;text-align:center;}
+  .castcard img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:9px;margin-bottom:8px;}
+  .castcard b{display:block;font-size:14.5px;line-height:1.2;}
+  .castcard span{font-size:11.5px;color:#4a5a66;line-height:1.35;display:block;margin-top:3px;}
+  .more-cast{grid-column:1 / -1;text-align:center;font-size:12.5px;color:#8a8271;font-style:italic;}
+  .faq{margin-bottom:18px;}
+  .faq div{padding:10px 0;border-bottom:1px solid #eadfc4;font-size:14px;}
+  .faq div:last-child{border-bottom:none;}
+  .faq b{display:block;color:var(--ink);margin-bottom:2px;}
+  .faq span{color:#4a5a66;}
+  .info-link{display:block;text-align:center;font-size:14px;font-weight:600;color:var(--deep);margin-top:6px;}
+
+  footer{margin-top:24px;padding-top:16px;border-top:1px solid #eadfc4;font-size:12px;color:#8a8271;text-align:center;}
+  footer a{color:var(--deep);}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="eyebrow">The Workers Circle presents</div>
+  <h1>An American Tail<br><span class="live">A Night of Stars &amp; Song — Live</span></h1>
+  <p class="sub">Thursday, September 10 · 8:30 p.m. ET / 5:30 p.m. PT · streaming everywhere</p>
+
+  <div class="count" id="count">
+    <div class="unit"><b id="cd">–</b><span>days</span></div>
+    <div class="unit"><b id="ch">–</b><span>hours</span></div>
+    <div class="unit"><b id="cm">–</b><span>min</span></div>
+  </div>
+
+  <!-- ===== STATE 1: registered, link not yet live ===== -->
+  <div class="state" id="state-pre">
+    <div class="pill">✓ You're in!</div>
+    <div class="steps">
+      <p><b>Your spot is reserved.</b> Here's what happens next:</p>
+      <p>1 · Your streaming link will appear <b>right here on this page</b> — bookmark it.</p>
+      <p>2 · We'll also email it to you before the show, with a reminder the day of.</p>
+      <p>3 · Invite a friend below — every ticket supports the Workers Circle's work for an inclusive democracy.</p>
+    </div>
+  </div>
+
+  <!-- ===== STATE 2: stream live ===== -->
+  <div class="state" id="state-live">
+    <a class="watch" id="watch-btn" href="#" rel="noopener">▶ &nbsp;Watch Now</a>
+    <p class="live-note">Trouble with the stream? Refresh this page — the newest link always lives here.</p>
+  </div>
+
+  <!-- ===== share ===== -->
+  <div class="share">
+    <h2>Bring a friend to the show</h2>
+    <p>One night only — share the event and watch together, wherever you are.</p>
+    <button class="share-btn" id="share-native">Share the Event</button>
+    <div class="share-row">
+      <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.circle.org%2Fbenefit2026" target="_blank" rel="noopener">Share on Facebook</a>
+      <a href="https://wa.me/?text=Join%20me%20for%20An%20American%20Tail%20%E2%80%94%20performed%20live%2C%20one%20night%20only%2C%20Sept%2010!%20Starring%20Jesse%20Eisenberg%2C%20Bernadette%20Peters%2C%20Richard%20Kind%20%26%20more.%20Tickets%3A%20https%3A%2F%2Fwww.circle.org%2Fbenefit2026" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+
+  <!-- ===== event info ===== -->
+  <div class="info">
+    <h2>Meet the Stars</h2>
+    <div class="cast">
+      <div class="castcard">
+        <img src="https://images.squarespace-cdn.com/content/v1/5f80b70aa6b3aa7e724c3426/c8db29fd-af70-4e41-a6b0-f330162a1fda/Jesse_Eisenberg-62192_%28cropped%29.jpg" alt="Jesse Eisenberg">
+        <b>Jesse Eisenberg</b><span>Academy Award–nominated actor, filmmaker, and playwright</span>
+      </div>
+      <div class="castcard">
+        <img src="https://images.squarespace-cdn.com/content/v1/5f80b70aa6b3aa7e724c3426/38b4ecb9-1733-42f3-8fc2-aa0b82a3f700/BernadettePeters-byPhilipRomano.jpg" alt="Bernadette Peters">
+        <b>Bernadette Peters</b><span>Tony Award–winning actress and singer</span>
+      </div>
+      <div class="castcard">
+        <img src="https://images.squarespace-cdn.com/content/v1/5f80b70aa6b3aa7e724c3426/d6207a5a-be48-4b28-a00a-eb4f35df9066/richardkind.jpg" alt="Richard Kind">
+        <b>Richard Kind</b><span>American actor and comedian</span>
+      </div>
+      <div class="castcard">
+        <img src="https://images.squarespace-cdn.com/content/v1/5f80b70aa6b3aa7e724c3426/d1d16a25-d5a2-4976-b598-f440a67ef88c/MALKY%2B1%2Bcopy.webp" alt="Malky Goldman">
+        <b>Malky Goldman</b><span>Tribeca Film Festival featured actor and artist</span>
+      </div>
+      <div class="more-cast">Additional performers to be announced.</div>
+    </div>
+
+    <h2>Good to Know</h2>
+    <div class="faq">
+      <div><b>How do I watch?</b><span>Through your virtual event link — it will appear on this page and arrive by email before the show.</span></div>
+      <div><b>Is it recorded?</b><span>No — this is a one-night-only live event.</span></div>
+      <div><b>Why this event matters</b><span>Nearly 40 years after its release, An American Tail remains a powerful story about immigration, hope, and the search for freedom. Every ticket helps the Workers Circle protect democracy, defend immigrants, and safeguard civil liberties.</span></div>
+    </div>
+    <a class="info-link" href="https://www.circle.org/benefit2026" target="_blank" rel="noopener">Full event details, sponsorships &amp; more →</a>
+  </div>
+
+  <footer>
+    The Workers Circle · 125+ years of Jewish culture for a just world · <a href="https://circle.org">circle.org</a>
+  </footer>
+</div>
+
+<script>
+/* ================= CONFIG — the only things you ever edit ================= */
+const STREAM_URL = "";                            // paste the YouTube link when it's final — page flips to live state automatically
+const EVENT_ISO  = "2026-09-10T20:30:00-04:00";   // Sept 10, 8:30 PM ET
+/* ========================================================================= */
+
+const pre = document.getElementById('state-pre');
+const live = document.getElementById('state-live');
+if (STREAM_URL) {
+  document.getElementById('watch-btn').href = STREAM_URL;
+  live.classList.add('active');
+} else {
+  pre.classList.add('active');
+}
+
+const target = new Date(EVENT_ISO).getTime();
+function tick(){
+  const d = target - Date.now();
+  if (d <= 0) { document.getElementById('count').style.display = 'none'; return; }
+  document.getElementById('cd').textContent = Math.floor(d/86400000);
+  document.getElementById('ch').textContent = Math.floor(d%86400000/3600000);
+  document.getElementById('cm').textContent = Math.floor(d%3600000/60000);
+}
+tick(); setInterval(tick, 30000);
+
+/* native share — shares the PUBLIC event page, not this access page */
+document.getElementById('share-native').addEventListener('click', async () => {
+  const data = {
+    title: "An American Tail — Live, Sept 10",
+    text: "Join me for An American Tail — performed live, one night only, September 10! Starring Jesse Eisenberg, Bernadette Peters, Richard Kind & more.",
+    url: "https://www.circle.org/benefit2026"
+  };
+  if (navigator.share) { try { await navigator.share(data); } catch(e){} }
+  else { window.open("https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(data.url), "_blank"); }
+});
+</script>
+
+<!-- GoatCounter -->
+<script data-goatcounter="https://workercirclebenefit2026.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
