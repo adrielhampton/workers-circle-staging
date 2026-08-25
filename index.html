@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>You're In! — An American Tail: A Night of Stars and Song</title>
 
-<!-- ========== OG / SOCIAL — ticket-holder framing; shares self-route to the public page ========== -->
+<!-- ========== OG / SOCIAL — ticket-holder framing; shares self-route to the ticket page ========== -->
 <meta property="og:title" content="Ticket Holder Access — An American Tail, Live">
 <meta property="og:description" content="This is the access page for ticket holders. Want to join us September 10? Get tickets at circle.org/benefit2026">
 <meta property="og:image" content="https://static1.squarespace.com/static/5f80b70aa6b3aa7e724c3426/t/6a627790e5b232381a79d45c/1784838032454/AAT+Website+Banner.png?format=1500w">
@@ -79,7 +79,8 @@
   .castcard img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:9px;margin-bottom:8px;}
   .castcard b{display:block;font-size:14.5px;line-height:1.2;}
   .castcard span{font-size:11.5px;color:#4a5a66;line-height:1.35;display:block;margin-top:3px;}
-  .more-cast{grid-column:1 / -1;text-align:center;font-size:12.5px;color:#8a8271;font-style:italic;}
+  .more-cast{grid-column:1 / -1;text-align:center;font-size:13px;color:#4a5a66;background:#fff8e8;border:1px solid #f0d9a0;border-radius:12px;padding:12px;}
+  .more-cast b{color:var(--ink);}
   .faq{margin-bottom:18px;}
   .faq div{padding:10px 0;border-bottom:1px solid #eadfc4;font-size:14px;}
   .faq div:last-child{border-bottom:none;}
@@ -123,11 +124,13 @@
   <!-- ===== share ===== -->
   <div class="share">
     <h2>Bring a friend to the show</h2>
-    <p>One night only — share the event and watch together, wherever you are.</p>
+    <p>One night only — share the ticket link and watch together, wherever you are.</p>
     <button class="share-btn" id="share-native">Share the Event</button>
     <div class="share-row">
-      <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.circle.org%2Fbenefit2026" target="_blank" rel="noopener">Share on Facebook</a>
-      <a href="https://wa.me/?text=Join%20me%20for%20An%20American%20Tail%20%E2%80%94%20performed%20live%2C%20one%20night%20only%2C%20Sept%2010!%20Starring%20Jesse%20Eisenberg%2C%20Bernadette%20Peters%2C%20Richard%20Kind%20%26%20more.%20Tickets%3A%20https%3A%2F%2Fwww.circle.org%2Fbenefit2026" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fsecure.actblue.com%2Fdonate%2Famerican-tail-v1b%3Frefcode%3Dat26-share" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://twitter.com/intent/tweet?text=Join%20me%20for%20An%20American%20Tail%20%E2%80%94%20performed%20live%2C%20one%20night%20only%2C%20Sept%2010!%20Starring%20Mark%20Hamill%2C%20Bernadette%20Peters%2C%20Laurence%20Fishburne%20%26%20more.&url=https%3A%2F%2Fsecure.actblue.com%2Fdonate%2Famerican-tail-v1b%3Frefcode%3Dat26-share" target="_blank" rel="noopener">X</a>
+      <a href="https://wa.me/?text=Join%20me%20for%20An%20American%20Tail%20%E2%80%94%20performed%20live%2C%20one%20night%20only%2C%20Sept%2010!%20Starring%20Mark%20Hamill%2C%20Bernadette%20Peters%2C%20Laurence%20Fishburne%20%26%20more.%20Tickets%3A%20https%3A%2F%2Fsecure.actblue.com%2Fdonate%2Famerican-tail-v1b%3Frefcode%3Dat26-share" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:?subject=Join%20me%20for%20An%20American%20Tail%20%E2%80%94%20Live%2C%20Sept%2010&body=One%20night%20only%3A%20An%20American%20Tail%2C%20performed%20live%20September%2010%2C%20starring%20Mark%20Hamill%2C%20Bernadette%20Peters%2C%20Laurence%20Fishburne%2C%20Jesse%20Eisenberg%20and%20more.%20Every%20ticket%20supports%20the%20Workers%20Circle.%0A%0ATickets%3A%20https%3A%2F%2Fsecure.actblue.com%2Fdonate%2Famerican-tail-v1b%3Frefcode%3Dat26-share" rel="noopener">Email</a>
     </div>
   </div>
 
@@ -136,22 +139,22 @@
     <h2>Meet the Stars</h2>
     <div class="cast">
       <div class="castcard">
-        <img src="https://images.squarespace-cdn.com/content/v1/5f80b70aa6b3aa7e724c3426/c8db29fd-af70-4e41-a6b0-f330162a1fda/Jesse_Eisenberg-62192_%28cropped%29.jpg" alt="Jesse Eisenberg">
+        <img src="images/eisenberg.jpg" alt="Jesse Eisenberg">
         <b>Jesse Eisenberg</b><span>Academy Award–nominated actor, filmmaker, and playwright</span>
       </div>
       <div class="castcard">
-        <img src="https://images.squarespace-cdn.com/content/v1/5f80b70aa6b3aa7e724c3426/38b4ecb9-1733-42f3-8fc2-aa0b82a3f700/BernadettePeters-byPhilipRomano.jpg" alt="Bernadette Peters">
+        <img src="images/hamill.jpg" alt="Mark Hamill">
+        <b>Mark Hamill</b><span>Actor &amp; pop-culture icon</span>
+      </div>
+      <div class="castcard">
+        <img src="images/fishburne.jpg" alt="Laurence Fishburne">
+        <b>Laurence Fishburne</b><span>Tony and Emmy Award–winning actor</span>
+      </div>
+      <div class="castcard">
+        <img src="images/peters.jpg" alt="Bernadette Peters">
         <b>Bernadette Peters</b><span>Tony Award–winning actress and singer</span>
       </div>
-      <div class="castcard">
-        <img src="https://images.squarespace-cdn.com/content/v1/5f80b70aa6b3aa7e724c3426/d6207a5a-be48-4b28-a00a-eb4f35df9066/richardkind.jpg" alt="Richard Kind">
-        <b>Richard Kind</b><span>American actor and comedian</span>
-      </div>
-      <div class="castcard">
-        <img src="https://images.squarespace-cdn.com/content/v1/5f80b70aa6b3aa7e724c3426/d1d16a25-d5a2-4976-b598-f440a67ef88c/MALKY%2B1%2Bcopy.webp" alt="Malky Goldman">
-        <b>Malky Goldman</b><span>Tribeca Film Festival featured actor and artist</span>
-      </div>
-      <div class="more-cast">Additional performers to be announced.</div>
+      <div class="more-cast"><b>Also starring:</b> Richard Kind · Malky Goldman · Dulé Hill · Tracie Thoms · Josh Andrés Rivera<br>…with more to be announced.</div>
     </div>
 
     <h2>Good to Know</h2>
@@ -193,12 +196,12 @@ function tick(){
 }
 tick(); setInterval(tick, 30000);
 
-/* native share — shares the PUBLIC event page, not this access page */
+/* native share — shares the refcoded ticket link */
 document.getElementById('share-native').addEventListener('click', async () => {
   const data = {
     title: "An American Tail — Live, Sept 10",
-    text: "Join me for An American Tail — performed live, one night only, September 10! Starring Jesse Eisenberg, Bernadette Peters, Richard Kind & more.",
-    url: "https://www.circle.org/benefit2026"
+    text: "Join me for An American Tail — performed live, one night only, September 10! Starring Mark Hamill, Bernadette Peters, Laurence Fishburne & more.",
+    url: "https://secure.actblue.com/donate/american-tail-v1b?refcode=at26-share"
   };
   if (navigator.share) { try { await navigator.share(data); } catch(e){} }
   else { window.open("https://www.facebook.com/sharer/sharer.php?u=" + encodeURIComponent(data.url), "_blank"); }
